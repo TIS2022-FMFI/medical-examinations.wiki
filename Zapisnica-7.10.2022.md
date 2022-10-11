@@ -18,11 +18,7 @@ Ak my automaticky, možná knižnica python sharepoint – potreba konfiguračn�
 
 Potreba vytvárať excel súbor periodicky alebo len na dopyt uloženia? Treba sa spýtať. 
 
-Nové uhlíky prišli 
-
 Otázka prístupu na server, dajú nám databázu alebo nie? 
-
-Matúš si išiel po nový náustok 
 
 Spísanie prvotných požiadaviek 
 
