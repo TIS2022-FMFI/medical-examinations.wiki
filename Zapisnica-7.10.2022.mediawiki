@@ -4,13 +4,11 @@ Dátum: 7.10.2022
 
 Body stretnutia: 
 
-Meeting v Shisha Town, Mäta + ľad 
+# Meeting v Shisha Town, Mäta + ľad 
+# Riešenie problému - Databáza, áno alebo nie 
+# Dohodnutie stretnutia s IT tímom na piatok 14.10.2022 
+# Prečítanie opráv od zadávateľa: 
 
-Riešenie problému - Databáza, áno alebo nie 
-
-Dohodnutie stretnutia s IT tímom na piatok 14.10.2022 
-
-Prečítanie opráv od zadávateľa: 
 
 Potrebný export dát do Excel súboru, potreba zálohovať na sharepoint, buď zadávateľ 	manuálne alebo my automaticky 
 
