@@ -1,3 +1,8 @@
+Dátum: 21.9.2022
+
+Účastníci: Peter Briedon, Martin Frank, Matúš Bystrický, Matúš Kočalka
+
+Body stretnutia:
 # implementing - Bystricky
 # dokumentacia - Frank
 # komunikacia - Kocalka
