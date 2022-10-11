@@ -8,13 +8,9 @@ Body stretnutia:
 # Riešenie problému - Databáza, áno alebo nie 
 # Dohodnutie stretnutia s IT tímom na piatok 14.10.2022 
 # Prečítanie opráv od zadávateľa: 
-
-
-Potrebný export dát do Excel súboru, potreba zálohovať na sharepoint, buď zadávateľ 	manuálne alebo my automaticky 
-
-Ak my automaticky, možná knižnica python sharepoint – potreba konfiguračného súboru 	kde sú uložené citlivé údaje zadávateľa  na prístup k sharepointu. 
-
-Potreba vytvárať excel súbor periodicky alebo len na dopyt uloženia? Treba sa spýtať. 
+# Potrebný export dát do Excel súboru, potreba zálohovať na sharepoint, buď zadávateľ 	manuálne alebo my automaticky 
+# Ak my automaticky, možná knižnica python sharepoint – potreba konfiguračného súboru 	kde sú uložené citlivé údaje zadávateľa  na prístup k sharepointu. 
+# Potreba vytvárať excel súbor periodicky alebo len na dopyt uloženia? Treba sa spýtať. 
 
 Otázka prístupu na server, dajú nám databázu alebo nie? 
 
