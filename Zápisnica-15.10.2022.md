@@ -1,5 +1,6 @@
 Účastníci: Matúš Bystrický, Peter Briedoň, Matúš Kočalka
 Body stretnutia:
+
 # Rýchle zrekapitulovanie posleného spoločného stretnuia.
 # Diskutácia o dohode o prechode z desktop na webovú aplikáciu.
 # Začanie s písaním Katalógu požiadaviek. Kapitoly 1 a 2.
