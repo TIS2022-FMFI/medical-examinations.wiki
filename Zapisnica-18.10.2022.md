@@ -2,6 +2,8 @@
 
 Body stretnutia:
 * Rýchle zrekapitulovanie posleného spoločného stretnuia.
-* Dokoncienie Katalogu poziadaviek
-* Rozoberanie ci bude v PHP alebo python
-* Vytvaranie prvotnej databazovej struktury
+* Diskusia o stave Katalogu poziadaviek a jeho dokoncienie. 
+* Diskusia ci bude code pisan i v PHP alebo v pythone.
+* Vytvaranie prvotnej databazovej struktury.
+* Prestavka večerného stretnutia.
+
