@@ -1,0 +1,8 @@
+Zapisnica 19.10.2022
+účastníci: Matúš Kočalka, Matúš Bystrický.
+Body programu:
+# oprava katalógu požiadaviek
+
+Na čo sme počas strtnutia došli:
+Spytať sa, či previdlo typu pozícia a zmennosť bude pre každého zamnestnaca každé práve jedno / aspoň jedno.
+Akceptovanie volitelnej požiadavky o vytvárani
