@@ -7,11 +7,14 @@ Planovana agenda:
 # Riešenie zálohy, ako často a kam
 # Konzultacia výzoru, ako by to mohlo vyzerať
 # Konzultovanie Katalógu požadaviek
+# Konzultacia bezpecnosti, kvôli rodným číslam
 
 Zodpovedanie otazok:
 # na serveri vieme posielať maily cez iny server
 # na serveri môžeme fungovať, mal by byť python 3.9 môže byť Django
 # zalohovanie servera, nemusíme to my riešiť, kedze to bude na serveri
+# Bolo by bezpečne zabezpečiť, je toho veľa a ich informatik neodporuča kvôli obtiažnosti 
+# Oni si prekonzultuju interne, či budú rodné čísla, odporúčanie pridať prázdne pole a prípadne by sa doplnilo
 
 
 Zapracovať:
