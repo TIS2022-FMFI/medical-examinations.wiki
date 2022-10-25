@@ -1,11 +1,12 @@
 20.10.2022 Stretnutie so zadavateľom 
 Účastníci: Zadavatelia, Martin Frank, Matúš Bystrický, Matúš kočalka
 Planovana agenda:
-# Konverzacia o serveri
-- rozposielanie mailom
-- ci je python naistalovany na serveri
-- Riesenie zalohy, ako casto a kam
-Ano:
+- Konverzacia o serveri
+# rozposielanie mailom, ci by sme dostali email alebo vytvorime
+# ci je python naistalovany na serveri
+# Riesenie zalohy, ako casto a kam
+
+Zodpovedanie otazok:
 # na serveri vieme posielať maily cez iny server
 # na serveri môžeme fungovať python 3.9 môže byť Django
 # zalohovanie servera, nemusíme to my riešiť.
