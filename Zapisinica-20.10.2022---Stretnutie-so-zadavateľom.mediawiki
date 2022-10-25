@@ -2,7 +2,7 @@
 Účastníci: Zadavatelia, Martin Frank, Matúš Bystrický, Matúš kočalka
 
 Planovana agenda:
-# Konverzacia o serveri
+# Konverzacia o serveri, co vsetko tam je a ci sa da nieco pridat naviac
 # rozposielanie mailom, ci by sme dostali email alebo vytvorime
 # ci je python naistalovany na serveri
 # Riesenie zalohy, ako casto a kam
