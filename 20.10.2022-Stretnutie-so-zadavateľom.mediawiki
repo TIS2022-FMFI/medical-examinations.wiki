@@ -5,7 +5,7 @@ Planovana agenda:
 - rozposielanie mailom
 - ci je python naistalovany na serveri
 - Riesenie zalohy, ako casto a kam
-
+Ano:
 # na serveri vieme posielať maily cez iny server
 # na serveri môžeme fungovať python 3.9 môže byť Django
 # zalohovanie servera, nemusíme to my riešiť.
