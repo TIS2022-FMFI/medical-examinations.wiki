@@ -6,12 +6,13 @@ Planovana agenda:
 # rozposielanie mailom, ci by sme dostali email alebo vytvorime
 # ci je python naistalovany na serveri
 # Riesenie zalohy, ako casto a kam
+# Konzultovanie Katalógu požadaviek
 
 Zodpovedanie otazok:
 # na serveri vieme posielať maily cez iny server
 # na serveri môžeme fungovať python 3.9 môže byť Django
-# zalohovanie servera, nemusíme to my riešiť.
-# Konzultovanie Katalógu požadaviek
+# zalohovanie servera, nemusíme to my riešiť, kedze to bude na serveri
+
 
 Zapracovať:
 # Uživateľ si môže rozkliknúť každého zamestnanca:
