@@ -29,4 +29,5 @@ Zapracovať:
 ## editor pravidiel s vyskakovacim oknom, ci naozaj chce ulozit zmeny
 ## ukladat datum akejkolvek zmeny pravidla, vyskakovacie okno
 ## pravidlo ma miesto
+## pridať obmedzenia
 # odporúčanie pridať prázdne pole a prípadne by sa doplnilo rodnými číslami
