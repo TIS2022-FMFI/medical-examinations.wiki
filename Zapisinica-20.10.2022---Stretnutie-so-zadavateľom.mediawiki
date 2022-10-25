@@ -23,5 +23,5 @@ Zapracovať:
 # pravidelnosť kategórií sa dá meniť
 # aby sa dalo:
 ## editor pravidiel s vyskakovacim oknom, ci naozaj chce ulozit zmeny
-## ukladat datum akejkolvek zmeny pravidlo, vyskakovacie okno
+## ukladat datum akejkolvek zmeny pravidla, vyskakovacie okno
 ## pravidlo ma miesto
