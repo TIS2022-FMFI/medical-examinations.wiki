@@ -1,5 +1,6 @@
 20.10.2022 Stretnutie so zadavateľom 
 Účastníci: Zadavatelia, Martin Frank, Matúš Bystrický, Matúš kočalka
+
 Planovana agenda:
 - Konverzacia o serveri
 # rozposielanie mailom, ci by sme dostali email alebo vytvorime
