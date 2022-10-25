@@ -5,6 +5,7 @@ Planovana agenda:
 # Konverzácia o serveri, čo všetko tam je a či sa dá niečo pridať naviac
 # rozposielanie mailom, či by sme dostali email alebo musíme ho vytvoriť
 # Riešenie zálohy, ako často a kam
+# Konzultacia výzoru, ako by to mohlo vyzerať
 # Konzultovanie Katalógu požadaviek
 
 Zodpovedanie otazok:
