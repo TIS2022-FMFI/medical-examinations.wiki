@@ -14,7 +14,7 @@ Zodpovedanie otazok:
 # na serveri môžeme fungovať, mal by byť python 3.9 môže byť Django
 # zalohovanie servera, nemusíme to my riešiť, kedze to bude na serveri
 # Bolo by bezpečne zabezpečiť, je toho veľa a ich informatik neodporuča kvôli obtiažnosti 
-# Oni si prekonzultuju interne, či budú rodné čísla
+# Oni si prekonzultuju interne, či budú rodné čísla, ale rozhodne pridať aspoň osobné číslo zamestnanca
 
 
 Zapracovať:
