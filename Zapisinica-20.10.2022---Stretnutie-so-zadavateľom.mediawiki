@@ -2,15 +2,14 @@
 Účastníci: Zadavatelia, Martin Frank, Matúš Bystrický, Matúš kočalka
 
 Planovana agenda:
-# Konverzacia o serveri, co vsetko tam je a ci sa da nieco pridat naviac
-# rozposielanie mailom, ci by sme dostali email alebo vytvorime
-# ci je python naistalovany na serveri
-# Riesenie zalohy, ako casto a kam
+# Konverzácia o serveri, čo vŠetko tam je a či sa dá nieČo pridať naviac
+# rozposielanie mailom, či by sme dostali email alebo musíme ho vytvoriť
+# Riešenie zálohy, ako často a kam
 # Konzultovanie Katalógu požadaviek
 
 Zodpovedanie otazok:
 # na serveri vieme posielať maily cez iny server
-# na serveri môžeme fungovať python 3.9 môže byť Django
+# na serveri môžeme fungovať, mal by byť python 3.9 môže byť Django
 # zalohovanie servera, nemusíme to my riešiť, kedze to bude na serveri
 
 
