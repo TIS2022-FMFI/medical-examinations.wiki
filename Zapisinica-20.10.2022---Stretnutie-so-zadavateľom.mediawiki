@@ -15,9 +15,9 @@ Zodpovedanie otazok:
 
 Zapracovať:
 # Uživateľ si môže rozkliknúť každého zamestnanca:
-- otovorí sa nové editovacie okno
-- tu sa mo môže v okne vybrať pozícia, zmennosť
-- vyklikať jednotlivé custom prehliadky
+## otovorí sa nové editovacie okno
+## tu sa mo môže v okne vybrať pozícia, zmennosť
+## vyklikať jednotlivé custom prehliadky
 # pravidla maju prehliadky s urovňou obtiažnosti (kateogórie 1, 2, 3...)
 # kategórie majú svoje pravidelnosti
 # pravidelnosť kategórií sa da meniť
