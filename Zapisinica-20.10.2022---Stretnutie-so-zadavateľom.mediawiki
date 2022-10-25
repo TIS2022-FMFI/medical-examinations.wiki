@@ -16,12 +16,12 @@ Zodpovedanie otazok:
 Zapracovať:
 # Uživateľ si môže rozkliknúť každého zamestnanca:
 ## otovorí sa nové editovacie okno
-## tu sa mo môže v okne vybrať pozícia, zmennosť
+## tu sa mu môže v okne vybrať pozícia, zmennosť
 ## vyklikať jednotlivé custom prehliadky
-# pravidla maju prehliadky s urovňou obtiažnosti (kateogórie 1, 2, 3...)
+# pravidla majú prehliadky s úrovňou obtiažnosti (kateogórie 1, 2, 3...)
 # kategórie majú svoje pravidelnosti
-# pravidelnosť kategórií sa da meniť
-# aby sa dalo
-# editor pravidiel s vyskakovacim oknom, ci naozaj chce ulozit zmeny
-# ukladat datum akejkolvek zmeny pravidlo, vyskakovacie okno
-# pravidlo ma miesto
+# pravidelnosť kategórií sa dá meniť
+# aby sa dalo:
+## editor pravidiel s vyskakovacim oknom, ci naozaj chce ulozit zmeny
+## ukladat datum akejkolvek zmeny pravidlo, vyskakovacie okno
+## pravidlo ma miesto
