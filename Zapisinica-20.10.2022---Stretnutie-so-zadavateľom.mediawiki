@@ -14,7 +14,7 @@ Zodpovedanie otazok:
 # na serveri môžeme fungovať, mal by byť python 3.9 môže byť Django
 # zalohovanie servera, nemusíme to my riešiť, kedze to bude na serveri
 # Bolo by bezpečne zabezpečiť, je toho veľa a ich informatik neodporuča kvôli obtiažnosti 
-# Oni si prekonzultuju interne, či budú rodné čísla, odporúčanie pridať prázdne pole a prípadne by sa doplnilo
+# Oni si prekonzultuju interne, či budú rodné čísla
 
 
 Zapracovať:
@@ -29,3 +29,4 @@ Zapracovať:
 ## editor pravidiel s vyskakovacim oknom, ci naozaj chce ulozit zmeny
 ## ukladat datum akejkolvek zmeny pravidla, vyskakovacie okno
 ## pravidlo ma miesto
+# odporúčanie pridať prázdne pole a prípadne by sa doplnilo rodnými číslami
