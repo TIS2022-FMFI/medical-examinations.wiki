@@ -1,0 +1,6 @@
+6.11.2022 Účastníci: Martin Frank, Matúš Bystrický, Matúš kočalka, Peter Briedoň
+
+Planovana agenda:
+# Vytvorenie prepojena Djanga a databazy
+# Konfiguracia Djanga 
+
