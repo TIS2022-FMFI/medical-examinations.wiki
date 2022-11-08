@@ -7,7 +7,7 @@ Body stretnutia:
 * Rýchle zrekapitulovanie posleného spoločného stretnuia. 
 * Skusanie modifikacie djanga suboru pomocou css
 * Zistenie nutnosti mat postgresql aspon 11
-* Zistenie nedostupnosti na serveri postgresql vyssi ako 10
+* Zistenie nedostupnosti na nasom serveri postgresql vyssi ako 10
 * prechod na mysql?
 
 Zapracovat: 
