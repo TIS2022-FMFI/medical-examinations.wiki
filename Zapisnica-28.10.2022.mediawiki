@@ -1,4 +1,5 @@
 28.10.2022 Účastníci: Martin Frank, Matúš Bystrický, Matúš kočalka, Peter Briedoň
+
 Planovana agenda:
 # Finalne dohodnutie vyberu php ci django
 Body stretnutia:
