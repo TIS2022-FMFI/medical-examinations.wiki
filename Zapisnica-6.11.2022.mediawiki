@@ -2,6 +2,14 @@
 
 Planovana agenda:
 # Vytvorenie prepojena Djanga a databazy
-# Konfiguracia Djanga 
+# Konfiguracia Djanga
 Body stretnutia:
 * Rýchle zrekapitulovanie posleného spoločného stretnuia. 
+* Skusanie modifikacie djanga suboru pomocou css
+* Zistenie nutnosti mat postgresql aspon 11
+* Zistenie nedostupnosti na serveri postgresql vyssi ako 10
+* prechod na mysql?
+
+Zapracovat: 
+* Lepsie sa zoznamit s Djangom
+* Zmena databazy na mysql
