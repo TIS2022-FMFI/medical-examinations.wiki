@@ -1,6 +1,5 @@
 Planovana agenda:
 # Finalne dohodnutie vyberu php ci django
- 
 Body stretnutia:
 * Rýchle zrekapitulovanie posleného spoločného stretnuia. 
 * Instalovanie Djanga
