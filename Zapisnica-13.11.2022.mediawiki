@@ -6,7 +6,7 @@ Planovana agenda:
 Body stretnutia:
 * Rekapitulacia z minuleho stretnutia
 * Co su to uml diagramy a ich typy
-* Priprava na midterm
+* Priprava na midterm v ramci precvicenia si uml diagramov
 * Funkcionalita djanga
 
 Zapracovat: 
