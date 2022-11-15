@@ -1,0 +1,13 @@
+13.11.2022 Účastníci: Martin Frank, Matúš Bystrický, Matúš kočalka, Peter Briedoň
+
+Planovana agenda:
+# Prejdenie si Uml diagramy
+# Preberanei Djangoa
+Body stretnutia:
+* Rekapitulacia z minuleho stretnutia
+* Co su to uml diagramy a ich typy
+* Priprava na midterm
+* Funkcionalita djanga
+
+Zapracovat: 
+* Zdokonalit sa s Djangom
