@@ -10,6 +10,11 @@ Body stretnutia:
 * Zhodnutie na vytvoreni dalsieho seqvencneho diagramu
 * Pridanie diagramov na github
 * Debata implementacie architektury
+* Implementácia elementárnych modelov: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
+* Vytvorenie admin superusera
+* Pridanie vsetkých pridaných modulov na admin stránku
+* reConfigurácia gitignore
+
 
 Zapracovat: 
 * Zdokonalit sa s Djangom
