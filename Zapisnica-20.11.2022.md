@@ -21,7 +21,7 @@ Prediskutované body:
 * reConfigurácia gitignore
 
 
-Zapracovat: 
+# Zapracovat: 
 * Zdokonalit sa s Djangom
-Dobrovoľníci:
+# Dobrovoľníci:
 * MatusK: do implementovať basic CRUD operácie pre moduly: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
