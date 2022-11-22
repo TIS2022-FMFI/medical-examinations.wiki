@@ -8,6 +8,7 @@ Body stretnutia:
 * Preformulovanie nazvov
 * Pripomienky k obsahu seqvencneho diagramu
 * Zhodnutie na vytvoreni dalsieho seqvencneho diagramu
+* Pridanie diagramov na github
 * Debata implementacie architektury
 
 Zapracovat: 
