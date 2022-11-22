@@ -25,3 +25,4 @@ Prediskutované body:
 * Zdokonalit sa s Djangom
 # Dobrovoľníci:
 * MatusK, MatusB: do implementovať basic CRUD operácie pre moduly: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
+* peterB: UML class-diagram, spomínaný zoznam
