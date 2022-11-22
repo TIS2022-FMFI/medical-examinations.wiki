@@ -1,7 +1,8 @@
 20.11.2022 Účastníci: Martin Frank, Matúš Bystrický, Matúš kočalka, Peter Briedoň
 
-Planovana agenda:
+Body stretnutia:
 # Konzultovanie diagramov
+Prediskutované body:
 * Konzultovanie diagramov
 * Pri usecase diagrame boli pripomienky k nazvom
 * Preformulovanie nazvov
@@ -11,6 +12,7 @@ Planovana agenda:
 
 
 # Začaať s Implementáciou
+Prediskutované body:
 * Debata implementacie architektury
 * Implementácia elementárnych modelov: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
 * Pridanie novej tabuľky do databázy. Lokáciu pre rule.
