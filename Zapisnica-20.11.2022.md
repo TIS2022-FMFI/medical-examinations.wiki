@@ -2,6 +2,7 @@
 
 Planovana agenda:
 # Konzultovanie diagramov
+# Začaať s Implementáciou
 Body stretnutia:
 * Konzultovanie diagramov
 * Pri usecase diagrame boli pripomienky k nazvom
@@ -11,8 +12,9 @@ Body stretnutia:
 * Pridanie diagramov na github
 * Debata implementacie architektury
 * Implementácia elementárnych modelov: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
+* Pridanie novej tabuľky do databázy. Lokáciu pre rule.
 * Vytvorenie admin superusera
-* Pridanie vsetkých pridaných modulov na admin stránku
+* Pridanie všetkých pridaných modulov na admin stránku
 * reConfigurácia gitignore
 
 
