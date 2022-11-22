@@ -11,7 +11,7 @@ Prediskutované body:
 * Pridanie diagramov na github
 
 
-# Začaať s Implementáciou
+# Začať s Implementáciou
 Prediskutované body:
 * Debata implementacie architektury
 * Implementácia elementárnych modelov: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
