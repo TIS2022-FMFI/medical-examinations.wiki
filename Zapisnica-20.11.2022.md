@@ -8,7 +8,7 @@ Body stretnutia:
 * Preformulovanie nazvov
 * Pripomienky k obsahu seqvencneho diagramu
 * Zhodnutie na vytvoreni dalsieho seqvencneho diagramu
-* Zacatie debaty implementacie architektury
+* Debata implementacie architektury
 
 Zapracovat: 
 * Zdokonalit sa s Djangom
