@@ -24,4 +24,4 @@ Prediskutované body:
 # Zapracovat: 
 * Zdokonalit sa s Djangom
 # Dobrovoľníci:
-* MatusK: do implementovať basic CRUD operácie pre moduly: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
+* MatusK, MatusB: do implementovať basic CRUD operácie pre moduly: employee, employeesRule, examinationType, passedExamination, rule, rulesExamination
