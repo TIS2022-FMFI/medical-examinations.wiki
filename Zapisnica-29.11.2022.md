@@ -28,4 +28,7 @@
 - pridanie priecinku templates s dvmi subormi general.html a navigation.html 
 - uprava settings aby vedel nast spominany priecinok
 
-# DOBUDUCNA: treba upratať git
+# DOBUDUCNA: 
+- treba upratať git
+- pokracovat v implementacii, potrebujeme dalsie CRUD operacie pre zvysne moduly. Staci uz iba pokracovat v style employee
+- implementacia login usera
