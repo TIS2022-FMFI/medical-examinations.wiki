@@ -20,7 +20,6 @@ Prediskutované body:
 * Pridanie všetkých pridaných modulov na admin stránku
 * reConfigurácia gitignore
 
-
 # Zapracovat: 
 * Zdokonalit sa s Djangom
 # Dobrovoľníci:
