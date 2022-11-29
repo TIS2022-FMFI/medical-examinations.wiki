@@ -1,0 +1,1 @@
+https://mkdev.me/posts/fundamentals-of-front-end-django
