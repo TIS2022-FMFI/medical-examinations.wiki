@@ -7,7 +7,7 @@
 
 
 Matúš Bystrický - moj debilnicek s pripomienkami pre zadavatelku: 
-* v tabulke zamestnacov zmazat neplatne datumy "mal by mať"
+* v tabulke zamestnacov zmazat alebo opravit neplatne datumy "mal by mať", "21.9.20202"
 * presunut stlpec Turnus
 
 
