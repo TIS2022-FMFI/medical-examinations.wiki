@@ -1,4 +1,16 @@
-.
+Účastníci: Martin Frank, Matúš Kočalka, Peter Briedoň, Matúš Bystrický
+Agenda: prejdenie si UI návrhu, excel uploderu, dlasich django CRUD operaciiodstranenie 
+
+
+# UI návrh:
+- odtsránenie stránky zamestnanci a zlúčenie jej obsahu so stránkou index.
+- upravenie stranky na vytvaranie jednotlivych zamestnancov
+- prejdenie si stranku prehliadok, uprava prehliadky sa otvori po kliknuti na nazov. pridanie datum poslednej zmeny a datum vytvorenia
+- stranka pravidiel: pridanie 
+- 
+
+
+
 .
 .
 .
