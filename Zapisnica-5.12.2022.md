@@ -24,12 +24,10 @@ Agenda: prejdenie si UI návrhu, excel uploderu, dlasich django CRUD operaciiods
 - Treba odstranit localitu z modelu "rule" lokalita bude zahrnuta v nazve, aby bola jednoa struktura s ostatnymi rules, ktore lokalitu nemaju
 - Vytvorily sa basic instancie v db do tabuliek Locality a ruleType aby sa mohli povytvarat testovacie instancie v rule
 
-.
-.
-.
-.
+
 
 # Excel uploader
+dokoncil som excel uploader
 Matúš Bystrický - moj debilnicek s pripomienkami pre zadavatelku: 
 * v tabulke zamestnacov zmazat alebo opravit neplatne datumy "mal by mať", "21.9.20202", "44537", "44644", "44663", "44748", "44743", "44743", "44663", "44748"
 * presunut stlpec Turnus
