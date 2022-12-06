@@ -30,7 +30,7 @@ Agenda: prejdenie si UI návrhu, excel uploderu, dlasich django CRUD operaciiods
 - dokoncil som excel uploader
 - Matúš Bystrický - moj debilnicek s pripomienkami pre zadavatelku: 
 - - v tabulke zamestnacov zmazat alebo opravit neplatne datumy "mal by mať", "21.9.20202", "44537", "44644", "44663", "44748", "44743", "44743", "44663", "44748"
-* presunut stlpec Turnus
+- - presunut stlpec Turnus
 
 
 
