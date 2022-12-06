@@ -20,7 +20,9 @@ Agenda: prejdenie si UI návrhu, excel uploderu, dlasich django CRUD operaciiods
 # CRUD
 - Pridanie examinationType CRUD funkcionality
 - Pridanie rule CRUD funkcionality
-- mergnute s mainom
+- Mergnute s mainom
+- Treba odstranit localitu z modelu "rule" lokalita bude zahrnuta v nazve, aby bola jednoa struktura s ostatnymi rules, ktore lokalitu nemaju
+- Vytvorily sa basic instancie v db do tabuliek Locality a ruleType aby sa mohli povytvarat testovacie instancie v rule
 
 .
 .
