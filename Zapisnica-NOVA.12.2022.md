@@ -1,4 +1,4 @@
-# aaa
+# Ucast: Matus Kocalka, Matus Bystricky, Martin Frank, Peter Briedon
 
 # Čo kto robil tento týždeň
 - úprava modelov (štruktúry dát a databázy) - Matúš Kočalka a Matúš Bystrický
