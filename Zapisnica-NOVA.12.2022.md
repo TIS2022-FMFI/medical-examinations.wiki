@@ -4,7 +4,7 @@
 - úprava modelov (štruktúry dát a databázy) - Matúš Kočalka a Matúš Bystrický
 
 # Completna prerabka struktury
-## Zamestnanec
+### Zamestnanec
 - zamestnanec má tri polia pozicia, oddelenie a pracovisko, ktore jednoznacne definuju jedno pravidlo s nazvom StatnePravidlo
 - kazdy zamestannec ma presne jedno StatnePravidlo
 - zamestnanec ma pole zmemmost, ktore definuje pravidlo na zaklade zmennosti, s nazvom PravidloZmennost
