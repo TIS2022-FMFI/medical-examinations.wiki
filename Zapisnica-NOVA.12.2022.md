@@ -1,5 +1,4 @@
 # Ucast
-- Matus Kocalka, Matus Bystricky, Martin Frank, Peter Briedon
 
 # Co kto robil tento tyzden
 - úprava modelov (štruktúry dát a databázy) - Matúš Kočalka a Matúš Bystrický
