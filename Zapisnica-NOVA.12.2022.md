@@ -1,4 +1,4 @@
-# co kto robil
+# Co kto robil tento tyzden
 **Matus Bystricky**
 
 * odkomunikovane potrebne zmeny vo vstupnom exceli
