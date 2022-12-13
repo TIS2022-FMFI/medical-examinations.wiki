@@ -34,6 +34,10 @@
 - ma svoj nazov
 
 
+# Matúš Bystrický - moj debilnicek s pripomienkami pre zadavatelku:
+- excel - zamestnanec na riadku 599 nema vyplnene oddelenie
+
+
 
 
  
