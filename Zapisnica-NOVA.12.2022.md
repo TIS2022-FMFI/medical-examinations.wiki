@@ -1,8 +1,6 @@
-# Ucast
-
 # Co kto robil tento tyzden
 - úprava modelov (štruktúry dát a databázy) - Matúš Kočalka a Matúš Bystrický
-- pridane views, urls a templates po zmene struktury (City, Department, Rule, PositionRule, ShiftRule)
+- pridane views, urls a templates po zmene struktury (City, Department, Rule, PositionRule, ShiftRule) - Matúš Bystrický
 - upravy navrhu GUI podla zadavatelky, uprava html podla potreby, prve verzie CSS, pridanie funkcionality loginrequired tam kde chybala, navrhy tabuliek v CSS, register formular CSS - Martin Frank
 
 # Kompletna prerabka struktury (perzistentneho modelu)
