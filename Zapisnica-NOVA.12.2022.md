@@ -1,13 +1,10 @@
 # co kto robil
-
--
-
---Matus Bystricky
+**Matus Bystricky**
 
 - odkomunikovane potrebne zmeny vo vstupnom exceli
 -
 -
-Niekto dalsi
+**Niekto dalsi**
 -
 -
 -
