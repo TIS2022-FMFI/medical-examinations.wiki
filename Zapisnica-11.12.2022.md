@@ -35,7 +35,8 @@
 
 
 # Matúš Bystrický - moj debilnicek s pripomienkami pre zadavatelku:
-- excel - zamestnanec na riadku 599 nema vyplnene oddelenie
+- excel - zamestnanec na riadku 56 a 599 nema vyplnene oddelenie
+- excel - zamestnanec na riadku 254 nema vyplnene mesto
 - zmenit nazov stlpca z "Pracovisko" na "Mesto"
 
 
